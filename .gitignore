@@ -1,0 +1,77 @@
+##### General OS/editor cruft
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+.history/
+
+##### Logs and debug
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.pid
+*.pid.lock
+
+##### Node/Package manager caches
+**/node_modules/
+**/.pnp
+**/.pnp.*
+.cache/
+
+##### TypeScript build info
+**/*.tsbuildinfo
+
+##### Test coverage
+coverage/
+
+##### Environment files (keep examples committed)
+.env
+.env.local
+.env.*
+.env.*.local
+!.env.example
+frontend/.env
+frontend/.env.local
+frontend/.env.*
+frontend/.env.*.local
+!frontend/.env.example
+
+##### Next.js build outputs
+frontend/.next/
+frontend/out/
+.next/
+out/
+
+##### Build/dist folders (safety for tooling)
+frontend/build/
+build/
+dist/
+
+##### Turbopack / Turbo cache
+.turbo/
+frontend/.turbo/
+
+##### Vercel local settings
+.vercel/
+frontend/.vercel/
+
+##### SSL keys and certs (never commit secrets)
+*.pem
+*.key
+*.cert
+
+##### Project-specific
+frontend/my-v0-project@0.1.0
+
+##### Lockfiles (we use pnpm; keep pnpm-lock.yaml committed)
+yarn.lock
+package-lock.json
+
+##### Misc editor/system files
+Thumbs.db
+*.swp
+*.swo
+.eslintcache
+
